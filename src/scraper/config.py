@@ -17,7 +17,10 @@ LOCALITIES_BY_PROVINCE = {
         "Caudete", "Tobarra", "La Gineta", "Tarazona de la Mancha", "Madrigueras",
     ),
     "Alicante": (),
-    "Almería": (),
+    "Almería": (
+        "Adra", "Albox", "Almería", "Berja", "Cuevas del Almanzora",
+        "El Ejido", "Huércal-Overa", "Níjar", "Roquetas de Mar", "Vícar",
+    ),
     "Álava": (
         "Vitoria-Gasteiz", "Llodio", "Amurrio", "Salvatierra/Agurain",
         "Oyón/Oion", "Iruña Oka/Iruña de Oca", "Alegría-Dulantzi",
@@ -64,7 +67,11 @@ LOCALITIES_BY_PROVINCE = {
         "Valdepeñas", "Manzanares", "Daimiel", "La Solana", "Campo de Criptana",
         "Almagro",
     ),
-    "Córdoba": (),
+    "Córdoba": (
+        "Baena", "Cabra", "Córdoba", "La Carlota", "Lucena",
+        "Montilla", "Palma del Río", "Pozoblanco", "Priego de Córdoba",
+        "Puente Genil",
+    ),
     "Cuenca": (
         "Campillo de Altobuey", "Cuenca", "Horcajo de Santiago",
         "Las Pedroñeras", "Mota del Cuervo", "Quintanar del Rey",
@@ -72,7 +79,10 @@ LOCALITIES_BY_PROVINCE = {
         "Villamayor de Santiago",
     ),
     "Girona": (),
-    "Granada": (),
+    "Granada": (
+        "Albolote", "Almuñécar", "Armilla", "Atarfe", "Baza",
+        "Granada", "Las Gabias", "Loja", "Maracena", "Motril",
+    ),
     "Guadalajara": (
         "Azuqueca de Henares", "Cabanillas del Campo", "El Casar",
         "Guadalajara", "Humanes", "Marchamalo", "Molina de Aragón",
@@ -91,7 +101,10 @@ LOCALITIES_BY_PROVINCE = {
         "Barbastro", "Binéfar", "Fraga", "Huesca", "Jaca", "Monzón",
         "Sabiñánigo", "Sariñena", "Tamarite de Litera", "Binaced",
     ),
-    "Jaén": (),
+    "Jaén": (
+        "Alcalá la Real", "Andújar", "Baeza", "Bailén", "Jaén",
+        "La Carolina", "Linares", "Martos", "Torredelcampo", "Úbeda",
+    ),
     "La Rioja": (
         "Logroño", "Calahorra", "Arnedo", "Haro", "Lardero", "Alfaro",
         "Nájera", "Villamediana de Iregua", "Santo Domingo de la Calzada",
@@ -112,7 +125,11 @@ LOCALITIES_BY_PROVINCE = {
         "Monforte de Lemos", "Ribadeo", "Sarria", "Vilalba", "Viveiro",
     ),
     "Madrid": ("Madrid",),
-    "Málaga": ("Málaga",),
+    "Málaga": (
+        "Antequera", "Benalmádena", "Estepona", "Fuengirola", "Marbella",
+        "Málaga", "Mijas", "Rincón de la Victoria", "Torremolinos",
+        "Vélez-Málaga",
+    ),
     "Murcia": ("Murcia",),
     "Navarra": (
         "Ansoáin", "Barañáin", "Berriozar", "Burlada",
